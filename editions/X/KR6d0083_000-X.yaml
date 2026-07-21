@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6d0083/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 法華經卓解自敘諸經皆修行軌則獨法華妙義殷殷開導殷殷示方便法門種種曉喻種種現接引神力務使未信令信未解令解未善生善已善增長竪窮三際橫亘十方在在醒人敬禮處處肅人遵奉借權顯實而實之真體躍躍在吐露間懸一通三而三之指歸隱隱在趨步外予年屆八旬有五精力日憊資用日窘回思大恩未報駒隙空延急集法華諸論而天台智師之科註為詳師詮藏通別圓四教而藏中菩薩乘槩隷為小不無遺議復檢清凉國師小始終頓圓五教揭其全宗細將七卷句為逗節為解一登繕帙便付剞劂彷昔賢豪秉燭夜遊之意亦俾速於披閱心目蚤豁如杲日麗天萬象靡不領其光荷其照此經分疏明了自軌軌他或得有功於法寶有益於人心有利於天下後世焉若介介擬議於如何玅法如何蓮華是不覷透本根徒枝尋葉摘奚補哉康熈丙午仲夏徐昌治覲周父盥題
   hash: sha256:7191f09549cf5e35233d88c1eca330e54d18c64305d811d2379c6347b60aeb0f
   markers:
   - {type: 序, offset: 0, content: No. 617-A 法華經卓解自敘, id: KR6d0083_X_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 法華經卓解
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X32/X32n0617.xml
     old_id: X32n0617
-hash: sha256:3dda9e0b4ff1647082dc60ba17c62466ec6c4b742d553c626cb884d70a5924de
+hash: sha256:a0a95f33ceb9cde4dd7ea3d67d8ce7204369fce933a926aac6bf0029fdd8ced9

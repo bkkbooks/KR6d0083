@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0083_000-X.yaml, hash: 'sha256:3dda9e0b4ff1647082dc60ba17c62466ec6c4b742d553c626cb884d70a5924de'}
+  - {seq: 0, filename: KR6d0083_000-X.yaml, hash: 'sha256:a0a95f33ceb9cde4dd7ea3d67d8ce7204369fce933a926aac6bf0029fdd8ced9'}
   - {seq: 1, filename: KR6d0083_001-X.yaml, hash: 'sha256:cd6109af3219c81ba63d022d29d10ab5f09adb36d4bbc4729112404d7a5bd017'}
   - {seq: 2, filename: KR6d0083_002-X.yaml, hash: 'sha256:2b769bbc103201c36c9884a720332ebdc49cb143e0691f7ad25c8817d12c74d6'}
   - {seq: 3, filename: KR6d0083_003-X.yaml, hash: 'sha256:086dc7d9309ed05cd9c64343fb3e9e5e6e915a0618091c2d79ab43502516b183'}
@@ -28,7 +28,7 @@ assets:
   - {seq: 6, filename: KR6d0083_006-X.yaml, hash: 'sha256:7055cf10372549ed0bed9f330b49ef4298d36a36c30e85b52454ace98169ff43'}
   - {seq: 7, filename: KR6d0083_007-X.yaml, hash: 'sha256:9c1665c8b945615388cb1d981173980af796007fa86b6604e8f72ceaf6a6a8fa'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0083_000-X.markers.yaml, hash: 'sha256:8b613660e5ce2df1c56ef57eabb2f78c7108438292d6bc56bb206ce0468e3d3e'}
+  - {seq: 0, role: markers, filename: assets/KR6d0083_000-X.markers.yaml, hash: 'sha256:e4ed685ef3b6fad3694909dfb3dd244e374f99589b809d9f1064466baf3cba22'}
   - {seq: 1, role: markers, filename: assets/KR6d0083_001-X.markers.yaml, hash: 'sha256:9c522deeb37697448e5566021a2410e247c78493fe4ba8801a73faa0d7792960'}
   - {seq: 2, role: markers, filename: assets/KR6d0083_002-X.markers.yaml, hash: 'sha256:ad664369ee7cc76c783bac79e5013beae03968e9640b765f4ffff4875f03c4a0'}
   - {seq: 3, role: markers, filename: assets/KR6d0083_003-X.markers.yaml, hash: 'sha256:2879bf323079aa32b0d646ad88ef356c5d90886b180c240797a5661abc37483d'}
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0083_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 617-A 法華經卓解自敘
@@ -397,4 +397,4 @@ table_of_contents:
   label: 普賢菩薩勸發品第二十八
   type: mulu
   level: 1
-hash: sha256:7ffcfcbb3d05346620bf7eae41c5e6172f0d8613bb30bfa191ab26b28a102445
+hash: sha256:745eb9dba955b12c2fb844cbda559dfd0d43a667578e03ca5251a2b4a2e0c840
